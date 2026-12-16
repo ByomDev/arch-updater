@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Actualizador de Arch
+Name[en]=Arch Updater
+Comment=Actualiza paquetes de repos oficiales y AUR
+Comment[en]=Update official repository and AUR packages
+Exec=arch-updater
+Icon=system-software-update
+Terminal=false
+Categories=System;PackageManager;
+Keywords=arch;pacman;aur;update;actualizar;updates;
+StartupNotify=true
